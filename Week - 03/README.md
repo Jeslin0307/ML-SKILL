@@ -231,5 +231,3 @@ By applying the K-Means Clustering algorithm, customers are divided into five gr
 The analysis helps understand customer spending patterns and demonstrates how customer segmentation can support business decisions and targeted marketing strategies.
 
 ---
-
-⭐ If you find this project useful, feel free to explore the notebook and dataset!
